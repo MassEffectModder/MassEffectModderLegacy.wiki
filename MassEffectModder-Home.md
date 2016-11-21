@@ -1,5 +1,3 @@
-Welcome to the MassEffectModder wiki!
-
 MassEffectModder is a tool intended for texture replacement for all three Mass Effect games series:
 
 Some MassEffectModder texture replacement tool features are as follows:
