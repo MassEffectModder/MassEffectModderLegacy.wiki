@@ -1,4 +1,4 @@
-![Update LOD Settings](https://c2.staticflickr.com/6/5441/31161467265_a567652b45.jpg)
+![Update LOD Settings](https://c2.staticflickr.com/6/5441/31161467265_0f9af2fc1d_o.png)
 
 Updating LOD settings is a must to ensure modded textures are correctly rendered ingame.
 
