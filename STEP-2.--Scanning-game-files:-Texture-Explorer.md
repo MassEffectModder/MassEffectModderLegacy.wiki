@@ -28,12 +28,13 @@ And a right mouse button click onto a selected texture will give you a context m
 
 ![Textures context menu](https://c2.staticflickr.com/6/5712/30354274863_b21e7782ac_o.png)
 
-* **Replace Texture (Ctrl+Y) **
+
+* **Replace Texture (Ctrl+Y)**
 
     This is the option for single texture replacement
-* **View --> Preview**
+* **View - Preview**
 
     Displays the selected texture preview.
-* **View --> Info**
+* **View - Info**
 
     Displays detailed texture info.
