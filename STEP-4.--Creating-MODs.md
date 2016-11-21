@@ -18,7 +18,7 @@ Please, notice the resulting .mem mod file will be:
 * stored at the parent folder of the source textures folder.
 * compressed as per game format.
 
-![Where the .mem mod file is](https://c4.staticflickr.com/6/5455/30354258123_d8431b35bd.jpg)
+![Where the .mem mod file is](https://c2.staticflickr.com/6/5455/30354258123_cb7b4c49a1_o.png)
 
 In previous example, source .dds texture files were at “\ALOT_ME2\NPC\ASA_KRO_QRN” folder
 
