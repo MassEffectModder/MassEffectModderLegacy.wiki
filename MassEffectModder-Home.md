@@ -15,7 +15,7 @@ Some MassEffectModder texture replacement tool features are as follows:
 * MassEffectModder also includes other additional -and optional- compress funtions to help you saving some extra free disk space more when your modding run is done.
 * It´s a x64 tool so it will work with 64 bits Windows versions only.
 
-NOTICE, please:
+**NOTICE, please:**
 
 * MassEffectModder is intended as a "stand alone" tool, not beign conceived to offer compatibility for other ME games series modding tools.
 
