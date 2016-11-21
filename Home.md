@@ -10,6 +10,6 @@ Welcome to the MassEffectModder wiki!
 
 [5. MassEffectModder aditional menus overview](https://github.com/MassEffectModder/MassEffectModder/wiki/5.-MassEffectModder-additional-menus-overview)
 
-[6. How to use MassEffectModder](https://github.com/MassEffectModder/MassEffectModder/wiki/6.-How-to-use-MassEffectModder:)
+[6. How to use MassEffectModder](https://github.com/MassEffectModder/MassEffectModder/wiki/6.-How-to-use-MassEffectModder)
 
 [7. HOW TO: ME2 modding run using MassEffectModder]()
