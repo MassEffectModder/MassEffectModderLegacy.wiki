@@ -20,7 +20,20 @@ You can navigate those folders and its content will be displayed, populating the
 
 ![Textures in Game Tree](https://c2.staticflickr.com/6/5652/30354277403_78ee7c455d_o.png)
 
-Selecting any texture at the center pane you will see a preview at the rigth pane.
+Selecting any texture at the center will show a preview at the rigth pane.
 
 ![Texture preview](https://c2.staticflickr.com/6/5582/30340329314_f23cd814df_o.png)
 
+And a right mouse button click onto a selected texture will give you a context menu:
+
+![Textures context menu](https://c2.staticflickr.com/6/5712/30354274863_b21e7782ac_o.png)
+
+* **Replace Texture (Ctrl+Y) **
+
+    This is the option for single texture replacement
+* **View --> Preview**
+
+    Displays the selected texture preview.
+* **View --> Info**
+
+    Displays detailed texture info.
