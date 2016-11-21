@@ -6,7 +6,7 @@ When launching Remove Empty Mipmaps you will receive an informative floating win
 
 ![Removing empty mipmaps start](https://c2.staticflickr.com/6/5499/30354272043_756e56ebae_o.png)
 
-
+During the empty mipmaps removal some info about its progress is displayed at the lower left corner.
 
 ![Removing empty mipmaps in progress](https://c2.staticflickr.com/6/5453/30340326674_f68f3e2360_o.png)
 
