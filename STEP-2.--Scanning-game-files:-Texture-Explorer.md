@@ -12,3 +12,15 @@ And as soon as game scan ends, an in every further use of Texture Explorer, you 
 
 ![Game Tree](https://c2.staticflickr.com/6/5622/30354278703_1d7a941105_o.png)
 
+The game map is a tree with one folder for every game .pcc file containing textures.
+
+Those folders are named as per the .pcc game files.
+
+You can navigate those folders and its content will be displayed, populating the center pane.
+
+![Textures in Game Tree](https://c2.staticflickr.com/6/5652/30354277403_78ee7c455d_o.png)
+
+Selecting any texture at the center pane you will see a preview at the rigth pane.
+
+![Texture preview](https://c2.staticflickr.com/6/5582/30340329314_f23cd814df_o.png)
+
