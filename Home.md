@@ -12,4 +12,4 @@ Welcome to the MassEffectModder wiki!
 
 [6. How to use MassEffectModder](https://github.com/MassEffectModder/MassEffectModder/wiki/6.-How-to-use-MassEffectModder)
 
-[7. HOW TO: ME2 modding run using MassEffectModder]()
+[7. HOW TO: ME2 modding run using MassEffectModder](https://github.com/MassEffectModder/MassEffectModder/wiki/7.-HOW-TO:-ME2-modding-run-using-MassEffectModder)
