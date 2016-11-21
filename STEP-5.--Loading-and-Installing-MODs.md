@@ -24,7 +24,7 @@ Selecting a texture at the center pane, a preview will be displayed at the rigth
 
 Notice also right clicking onto a mod at the left pane will give you a context menu 
 
-* **Apply Mods **
+* **Apply Mods**
 
 Launchs the selected mod install
 * **Delete Mods**
