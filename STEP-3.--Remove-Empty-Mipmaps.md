@@ -1,4 +1,4 @@
-![Remove Empty Mipmaps](https://c4.staticflickr.com/6/5518/30354273363_d72dd0ece2.jpg)
+![Remove Empty Mipmaps](https://c2.staticflickr.com/6/5518/30354273363_9f2058c892_o.png)
 
 Removing Empty Mipmaps is a must to ensure vanilla textures are correctly rendered in game with updated LOD settings.
 
