@@ -17,6 +17,7 @@ As soon as you complete the initial game scan process, when selecting Texture Ex
 ![MOD menu](https://c2.staticflickr.com/6/5501/31161469865_6c55f99b4c.jpg)
 
 ![Misc menu](https://c6.staticflickr.com/6/5623/31161468445_33cdb71a83.jpg)
+
 (sample images related to ME2 game modding)
 
 **NOTICE, please:** Search Texture menu has no submenu items.
