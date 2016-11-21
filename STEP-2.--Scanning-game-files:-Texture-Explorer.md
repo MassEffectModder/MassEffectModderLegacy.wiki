@@ -1,4 +1,4 @@
-![Texture Explorer](https://c8.staticflickr.com/6/5721/31161465495_3469c9d4f9.jpg)
+![Texture Explorer](https://c2.staticflickr.com/6/5721/31161465495_31b80e1066_o.png)
 
 First time set up: as soon as Texture Explorer is launched, main window splits in three window panes and, only for the first time, you will receive an informative floating window asking for your approval to continue. Just click “Yes” to start the game scan.
 
