@@ -41,3 +41,11 @@ As soon as required mods are loaded, you can install them.
 * You can always select more than one –or all- loaded mods for bulk installing selecting them while pressing CTRL (no contiguos selection) or SHIFT (contiguous selection). 
 
 When done, just right click and select Apply Mods.
+
+![Applying MODs](https://c2.staticflickr.com/6/5678/30354260643_3a8f6ae841_o.png)
+
+During install, in progress info is displayed at the lower left corner and every processed mod will dissapear from the left pane until the modding run is done.
+
+![MODs Install in progress](https://c2.staticflickr.com/6/5819/31161446975_14ba020527_o.png)
+
+And that´s all. So simple as it seems! :)
