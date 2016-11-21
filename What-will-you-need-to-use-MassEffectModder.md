@@ -10,6 +10,6 @@
 
 **NOTICE, please:**
 
-In previous case, at least, 4x4 pixels mipmaps and above are required always but any missing 4x4 pixel (or smaller) mipmaps  not present the modded texture will be replaced by vanilla texture ones.
+In previous case, at least, 4x4 pixels mipmaps and above are required always but any missing 4x4 pixel (or smaller) mipmaps  not present at the modded texture will be replaced by vanilla texture ones.
 
 
