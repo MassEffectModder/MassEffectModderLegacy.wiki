@@ -19,8 +19,8 @@ Some MassEffectModder texture replacement tool features are as follows:
 
 NOTICE, please:
 
-•	MassEffectModder is intended as a "stand alone" tool, not beign conceived to offer compatibility for other ME games series modding tools.
+* MassEffectModder is intended as a "stand alone" tool, not beign conceived to offer compatibility for other ME games series modding tools.
 
-•	MassEffectModder does not support .TPF texture files
+* MassEffectModder does not support .TPF texture files
 
 
