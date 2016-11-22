@@ -1,6 +1,6 @@
 **Welcome to the MassEffectModder wiki!**
 
-Here you got a mainly vissual, end user oriented, basic guide of MassEffectModder:
+Here you got a mainly visual, end user oriented, basic guide of MassEffectModder:
 
 [1. Introduction to MassEffectModder](https://github.com/MassEffectModder/MassEffectModder/wiki/1.--Introduction-to-MassEffectModder)
 
@@ -14,6 +14,6 @@ Here you got a mainly vissual, end user oriented, basic guide of MassEffectModde
 
 [6. How to use MassEffectModder](https://github.com/MassEffectModder/MassEffectModder/wiki/6.-How-to-use-MassEffectModder)
 
-And here you got also a mainly vissual, end user oriented, step by step basic modding guide using MassEffectModder:
+And here you got also a mainly visual, end user oriented, step by step basic modding guide using MassEffectModder:
  
 [7. HOW TO: ME2 modding run using MassEffectModder](https://github.com/MassEffectModder/MassEffectModder/wiki/7.-HOW-TO:-ME2-modding-run-using-MassEffectModder)
