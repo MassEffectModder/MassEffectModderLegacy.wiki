@@ -4,7 +4,7 @@ Prior to install any .mem mod file, those have to be loaded into MassEffectModde
 
 Notice you can load as much .mem mod files as you may want for a modding run.
 
-You can also choose individual or bulk .mem mod files installation.
+Note: You can also choose individual or bulk .mem mod files installation.
 
 Launching Load MODs will open a floating window where you can navigate your PC to select the .mem mod file you want to install.
 
