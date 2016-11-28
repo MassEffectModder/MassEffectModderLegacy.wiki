@@ -46,7 +46,7 @@ When done, just right click and select Apply Mods.
 
 During install, in progress info is displayed at the lower left corner and every processed mod will dissapear from the left pane until the modding run is done.
 
-You can improve speed by temporary disabling any file scanner like antivirus.
+Note: You can improve speed by temporary disabling any file scanner like antivirus.
 
 ![MODs Install in progress](https://c2.staticflickr.com/6/5819/31161446975_14ba020527_o.png)
 
