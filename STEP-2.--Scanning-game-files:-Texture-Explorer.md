@@ -32,9 +32,9 @@ And a right mouse button click onto a selected texture will give you a context m
 * **Replace Texture (Ctrl+Y)**
 
     This is the option for single texture replacement
-* **View - Preview**
+* **View - Preview (Ctrl+P)**
 
     Displays the selected texture preview.
-* **View - Info**
+* **View - Info (Ctrl+O)**
 
     Displays detailed texture info.
