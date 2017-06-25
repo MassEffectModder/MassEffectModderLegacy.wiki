@@ -1,5 +1,7 @@
 **Welcome to the MassEffectModder wiki!**
 
+**Wiki is a bit outdated, please use following guide: https://github.com/MassEffectModder/docs/raw/master/MassEffectModder_End_User_Guide_Rev2.pdf**
+
 Here you got a mainly visual, end user oriented, basic guide of MassEffectModder:
 
 [1. Introduction to MassEffectModder](https://github.com/MassEffectModder/MassEffectModder/wiki/1.--Introduction-to-MassEffectModder)
